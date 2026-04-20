@@ -1,0 +1,16 @@
+__pycache__/
+*.pyc
+.venv/
+env/
+
+data/*.csv
+models/*.cbm
+models/*.pkl
+
+.ipynb_checkpoints/
+*.ipynb
+
+.vscode/
+.idea/
+
+catboost_info/
